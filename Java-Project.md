@@ -1,6 +1,6 @@
 1주차
 
--Listener와 Thread를 사용하여 일반적인 방법으로 원형 게임 구현
+* -Listener와 Thread를 사용하여 일반적인 방법으로 원형 게임 구현
 -문제점 발견
   1.입력중에 다시 입력시 제대로 작동x
   2.Swing is not thread safe.
